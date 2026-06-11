@@ -5,6 +5,7 @@ psycopg2-binary
 python-multipart
 pymupdf
 scikit-learn
+pandas
 numpy
 joblib
 pydantic
